@@ -2461,7 +2461,7 @@ table.table.trending-table td, table.table.trending-table th{border-top: 1px sol
 .progress-field span{color: #fff!important; font-weight: 400!important;}
 .progress-field strong{color: #ccc!important;}
 
-.progress-modal-tabs button{background: #2c3136!important; color: #ddd!important;}
+.progress-modal-tabs button{background: #2c3136!important; color: #ddd!important; border: 1px solid #454748!important;}
 .progress-modal-tabs button.active{background: #7eb5e8 !important; color: #fff!important;}
 
 .progress-metrics .progress-metric::before{background: none!important;}
