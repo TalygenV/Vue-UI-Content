@@ -2458,17 +2458,15 @@ table.table.trending-table td, table.table.trending-table th{border-top: 1px sol
 .generation-card.active{ background: #213749!important;}
 
 .progress-fields .progress-field{ background: #2c3136!important; border-top: 1px solid #424447!important; border-right: 1px solid #424447!important; border-bottom: 1px solid #424447!important;}
-.progress-field span{color: #fff!important;}
+.progress-field span{color: #fff!important; font-weight: 400!important;}
 .progress-field strong{color: #ccc!important;}
 
 .progress-modal-tabs button{background: #2c3136!important; color: #ddd!important;}
 .progress-modal-tabs button.active{background: #7eb5e8 !important; color: #fff!important;}
 
-
-
 .progress-metrics .progress-metric::before{background: none!important;}
 .progress-metrics .progress-metric{background: #2c3136!important; border: 1px solid #424447!important; border-left: 2px solid #909aa8!important;}
-.progress-metrics .progress-metric span{color: #fff!important;}
+.progress-metrics .progress-metric span{color: #fff!important; font-weight: 400!important;}
 .progress-metrics .progress-metric strong{color: #ccc!important;}
 
 
