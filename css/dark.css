@@ -2462,11 +2462,10 @@ table.table.trending-table td, table.table.trending-table th{border-top: 1px sol
 .progress-field strong{color: #ccc!important;}
 
 .progress-modal-tabs button{background: #2c3136!important; color: #ddd!important;}
-.progress-metric::before{background: none!important;}
-.progress-metric{background: #2c3136!important; border: 1px solid #424447!important; border-left: 2px solid #909aa8!important;}
-
-.progress-metric span{color: #fff!important;}
-.progress-metric strong{color: #ccc!important;}
+.progress-metrics .progress-metric::before{background: none!important;}
+.progress-metrics .progress-metric{background: #2c3136!important; border: 1px solid #424447!important; border-left: 2px solid #909aa8!important;}
+.progress-metrics .progress-metric span{color: #fff!important;}
+.progress-metrics .progress-metric strong{color: #ccc!important;}
 
 
 
